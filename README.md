@@ -1,5 +1,7 @@
 # 把本地项目发布到 GitHub
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/Lee2277-t/github-publish-playbook?display_name=tag)](https://github.com/Lee2277-t/github-publish-playbook/releases)
+
 > **一份就够。** 不用同时翻十篇文档、十几个仓库。
 >
 > 这份手册把三样东西合在了一起：

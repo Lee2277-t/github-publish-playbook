@@ -1023,4 +1023,4 @@ git push --force-with-lease
 
 ## 许可
 
-本手册采用 [AGPL-3.0-only](../LICENSE)。
+本手册采用 [MIT](../LICENSE)。

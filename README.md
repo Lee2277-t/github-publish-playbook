@@ -1136,6 +1136,6 @@ Closes #42
 
 ## 许可
 
-本手册采用 [AGPL-3.0-only](LICENSE)。
+本手册采用 [MIT](LICENSE)。
 
 发现新坑欢迎提 Issue——尤其是上面没列到的。

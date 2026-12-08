@@ -33,7 +33,7 @@
 
 - GitHub CLI 手册：<https://cli.github.com/manual/>
 - GitHub REST 文档：<https://docs.github.com/rest>
-- 从已有源码建仓：<https://docs.github.com/repositories/creating-and-managing-repositories/creating-a-repository-from-an-existing-source-code>
+- 从已有源码建仓：<https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github>
 - 管理 Release：<https://docs.github.com/repositories/releasing-projects-on-github>
 - Actions：<https://docs.github.com/actions>
 - 许可证选择：<https://choosealicense.com>

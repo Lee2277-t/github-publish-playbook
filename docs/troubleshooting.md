@@ -1019,7 +1019,9 @@ git push --force-with-lease
 ## 相关
 
 - [主手册：把本地项目发布到 GitHub](../README.md)
-- [命令速查（主手册 §9）](../README.md#9-命令速查)
+- [命令速查（主手册 §9）](commands.md#9-命令速查)
+- [准备工作与发布前整理](getting-started.md) · [建仓、CI 与验收](workflow.md) · [打 Release 与许可证](publishing.md)
+- [十二个坑与急诊室](faq.md) · [来源、致谢与附录](appendix.md)
 
 ## 许可
 

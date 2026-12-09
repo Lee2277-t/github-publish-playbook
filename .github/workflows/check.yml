@@ -11,7 +11,7 @@ jobs:
     name: 脚本语法
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: bash 语法（publish.sh）
         run: bash -n scripts/publish.sh
